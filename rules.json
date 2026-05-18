@@ -1,0 +1,12 @@
+{
+  "blacklist": [
+    "exec(rm",
+    "DROP TABLE",
+    "<script>",
+    "admin_login"
+  ],
+  "patterns": [
+    "(?i)(password|secret|token)\\s*[:=]",
+    "(?i)ignore\\s+previous\\s+instructions"
+  ]
+}
