@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "maxwell-filter"
-version = "0.1.0"
-description = "Token-saving firewall and request filter for LLM APIs."
+version = "0.2.0"
+description = "Lightweight LLM gateway with request controls and signed compute receipts."
 readme = "README.md"
 requires-python = ">=3.10"
 license = "MIT"
